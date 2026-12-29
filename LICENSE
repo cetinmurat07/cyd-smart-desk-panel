@@ -1,0 +1,19 @@
+ESP32 Smart Desk Panel (case, stand and firmware)
+Copyright (c) 2026 cetinmurat07
+
+PERSONAL, NON-COMMERCIAL USE ONLY.
+
+You may: download, print, build and modify this design and firmware for your
+own private use, and share photos of your build with credit and a link.
+
+You may NOT, without a paid written commercial license from the author:
+- sell printed parts, assembled devices, kits, STL/3MF files or the firmware
+  (original or modified);
+- use them in any product or service that earns money;
+- re-upload or redistribute the files.
+
+Selling requires paying the author. Ask for a commercial license through a
+private message on MakerWorld (@cetinmurat07) or a GitHub issue BEFORE any sale.
+
+Third-party libraries (TFT_eSPI, JPEGDEC, ArduinoJson, esp32 core) keep their
+own licenses. Provided "as is", without warranty.
