@@ -4,7 +4,7 @@
 
 Turn a 3.5" "Cheap Yellow Display" into a desk companion: clock, weather, smart home, Spotify remote and more.
 
-**3D print files:** on MakerWorld, [@cetinmurat07](https://makerworld.com/en/@cetinmurat07) — *ESP32 Smart Desk Panel 3.5" CYD + Tilt Stand*.
+**3D print files:** on MakerWorld, [ESP32 Smart Desk Panel 3.5" CYD + Tilt Stand](https://makerworld.com/en/models/4008181-esp32-smart-desk-panel-3-5-cyd-tilt-stand).
 
 | | | |
 |---|---|---|
